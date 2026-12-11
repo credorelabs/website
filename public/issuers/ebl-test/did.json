@@ -1,11 +1,11 @@
 {
-  "id": "did:web:credore.xyz:issuers:ebl-test",
+  "id": "did:web:credore.xyz:issuers:ebl",
   "verificationMethod": [
     {
-      "id": "did:web:credore.xyz:issuers:ebl-test#keys-1",
       "type": "Multikey",
-      "controller": "did:web:credore.xyz:issuers:ebl-test",
-      "publicKeyMultibase": "zDnaebwd5FAZrQk2b2NpBbsA3RKbCY9Afrt2xwYpPcRKJm6GZ"
+      "id": "did:web:credore.xyz:issuers:ebl#keys-1",
+      "controller": "did:web:credore.xyz:issuers:ebl",
+      "publicKeyMultibase": "zDnaedt1kzrNQc1Kbc34z73vxTeREMnGNsjdbpUJ42R8U5eK4"
     }
   ],
   "@context": [
@@ -13,15 +13,15 @@
     "https://w3id.org/security/multikey/v1"
   ],
   "authentication": [
-    "did:web:credore.xyz:issuers:ebl-test#keys-1"
+    "did:web:credore.xyz:issuers:ebl#keys-1"
   ],
   "assertionMethod": [
-    "did:web:credore.xyz:issuers:ebl-test#keys-1"
+    "did:web:credore.xyz:issuers:ebl#keys-1"
   ],
   "capabilityInvocation": [
-    "did:web:credore.xyz:issuers:ebl-test#keys-1"
+    "did:web:credore.xyz:issuers:ebl#keys-1"
   ],
   "capabilityDelegation": [
-    "did:web:credore.xyz:issuers:ebl-test#keys-1"
+    "did:web:credore.xyz:issuers:ebl#keys-1"
   ]
 }
