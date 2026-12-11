@@ -25,32 +25,3 @@
     "did:web:credore.xyz:issuers:ebl-test#keys-1"
   ]
 }
-
-
-{
-  "id": "did:web:credore.xyz:issuers:ebl",
-  "verificationMethod": [
-    {
-      "type": "Multikey",
-      "id": "did:web:credore.xyz:issuers:ebl#keys-1",
-      "controller": "did:web:credore.xyz:issuers:ebl",
-      "publicKeyMultibase": "zDnaesSHzWFXAxfU9c8fZQB9iGcAg1MP4AzYrtRXCopPQYmcz"
-    }
-  ],
-  "@context": [
-    "https://www.w3.org/ns/did/v1",
-    "https://w3id.org/security/multikey/v1"
-  ],
-  "authentication": [
-    "did:web:credore.xyz:issuers:ebl#keys-1"
-  ],
-  "assertionMethod": [
-    "did:web:credore.xyz:issuers:ebl#keys-1"
-  ],
-  "capabilityInvocation": [
-    "did:web:credore.xyz:issuers:ebl#keys-1"
-  ],
-  "capabilityDelegation": [
-    "did:web:credore.xyz:issuers:ebl#keys-1"
-  ]
-}
