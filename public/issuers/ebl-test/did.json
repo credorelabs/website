@@ -5,7 +5,7 @@
       "type": "Multikey",
       "id": "did:web:credore.xyz:issuers:ebl-test#keys-1",
       "controller": "did:web:credore.xyz:issuers:ebl-test",
-      "publicKeyMultibase": "zDnaeimVK3L7w6RM7q8YkcH8zB9tTCbiZVzzieCXHCG8RkaTk"
+      "publicKeyMultibase": "zDnaebwd5FAZrQk2b2NpBbsA3RKbCY9Afrt2xwYpPcRKJm6GZ"
     }
   ],
   "@context": [
