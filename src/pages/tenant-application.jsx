@@ -7,12 +7,6 @@ import axios from "axios";
 import TenantApplicationPage from "../components/Tenant/TenantApplication.jsx";
 import TenantInvitationOnboarding from "../components/Tenant/TenantInvitationOnboarding.jsx";
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL?.replace(/\/+$/, "");
-
-const VALIDATE_INVITATION_URL = API_BASE_URL
-  ? `${API_BASE_URL}/tenant/customer/onboarding/validate-invitation`
-  : "";
-
 const TenantApplication = () => {
   const router = useRouter();
 
@@ -24,6 +18,17 @@ const TenantApplication = () => {
     ? router.query.accessToken[0]
     : router.query.accessToken;
 
+  const nodeType = router.query.node || "prod";
+
+  const API_BASE_URL = (
+    nodeType === "dev"
+      ? process.env.NEXT_PUBLIC_DEV_API_BASE_URL
+      : process.env.NEXT_PUBLIC_API_BASE_URL
+  )?.replace(/\/+$/, "");
+
+  const VALIDATE_INVITATION_URL = API_BASE_URL
+    ? `${API_BASE_URL}/tenant/customer/onboarding/validate-invitation`
+    : "";
   // Dynamic browser title
   const pageTitle = !accessToken
     ? "Tenant Application | Credore"
@@ -51,7 +56,7 @@ const TenantApplication = () => {
 
         if (!VALIDATE_INVITATION_URL) {
           throw new Error(
-            "API configuration is missing. Please configure NEXT_PUBLIC_API_URL."
+            "API configuration is missing. Please configure NEXT_PUBLIC_API_URL and NEXT_PUBLIC_DEV_API_BASE_URL."
           );
         }
 
@@ -109,7 +114,7 @@ const TenantApplication = () => {
     return () => {
       isMounted = false;
     };
-  }, [router.isReady, accessToken]);
+  }, [router.isReady, accessToken, VALIDATE_INVITATION_URL]);
 
   // Wait for Next.js router initialization.
   if (!router.isReady) {
